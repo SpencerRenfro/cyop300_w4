@@ -1,9 +1,19 @@
+"""
+Docstring for modules.phone_number_module
+"""
+
 def get_user_phone_number():
+    """
+    This function will take user input and return a phone number.
+    """
     phone_number = input("Enter your phone number (xxx-xxx-xxxx) : ")
     
     return phone_number
 
 def validate_phone_number(phone):
+    """
+    This function will validate a phone number.
+    """
     # Check overall length first
     if len(phone) != 12:
         return False
@@ -21,6 +31,9 @@ def validate_phone_number(phone):
     return True
 
 def main():
+    """
+    This function will run the phone number module.
+    """
     while True:
         phone_number = get_user_phone_number()
         if validate_phone_number(phone_number):

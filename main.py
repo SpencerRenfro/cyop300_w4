@@ -1,3 +1,12 @@
+"""
+Python Matrix Application
+Author: Spencer Renfro
+Date: 1-27-2025
+
+This application will allow the user to enter two 3x3 matrices and perform various operations on them.
+
+"""
+
 import numpy as np
 
 from modules import (
@@ -27,6 +36,10 @@ def prompt_yes_no(message):
 
 
 def transpose_mean(matrix_one, matrix_two):
+    """
+    This function will take two matrices and find the transpose of the sum of the two matrices.
+    It will then find the mean of each row and column.
+    """
     a = np.array(matrix_one)
     b = np.array(matrix_two)
 
@@ -41,6 +54,10 @@ def transpose_mean(matrix_one, matrix_two):
     return transpose.tolist()
 
 def main():
+    """
+    This is the main function of the program.
+    It will run the program.
+    """
     print("***************** Welcome to the Python Matrix Application ***********")
 
     while True:

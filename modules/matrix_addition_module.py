@@ -1,4 +1,10 @@
+"""
+Docstring for modules.matrix_addition_module
+"""
 def add_matrices(matrix1, matrix2):
+    """
+    This function will take two matrices and add them.
+    """
     result = [[0, 0, 0], [0, 0, 0], [0, 0, 0]]
 
     for i in range(3):

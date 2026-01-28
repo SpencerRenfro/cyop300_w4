@@ -1,9 +1,19 @@
+"""
+Docstring for modules.zipcode_module
+"""
+
 def get_zipcode():
+    """
+    This function will take user input and return a zipcode.
+    """
     zipcode = input("Enter your zipcode+4 (xxxxx-xxxx) :")
     
     return zipcode
 
 def validate_zipcode(zipcode):
+    """
+    This function will validate a zipcode.
+    """
     if len(zipcode) != 10:
         return False
 
@@ -18,6 +28,9 @@ def validate_zipcode(zipcode):
     return True
 
 def main():
+    """
+    This function will run the zipcode module.
+    """
     while True:
         zipcode = get_zipcode()
         if validate_zipcode(zipcode):
